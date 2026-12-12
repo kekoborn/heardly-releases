@@ -14,7 +14,7 @@ Website: **[heardly.pro](https://heardly.pro/)** · Docs: [heardly.pro/docs](htt
 
 - **Dictation into any app.** Hold a hotkey, speak, release, and the text appears at the cursor. Unlimited in the free version.
 - **Live call transcription, no bot.** Heardly takes your microphone and the audio of the app the call runs in (Zoom, Google Meet, Teams, Telegram, Telemost, or anything that plays sound). Text appears in a separate window as people talk. Nobody joins the call. Lines are labeled "Me" (microphone) and "Computer" (app audio); Heardly does not tell several remote people apart by voice.
-- **Audio and video files to text.** MP3, M4A, WAV, AIFF, MP4, MOV, with timestamps. Speaker separation in files is part of Pro.
+- **Audio and video files to text.** MP3, M4A, WAV, AIFF, MP4, MOV, with timestamps. Speaker separation for files is in Pro, with the `heardly -s` terminal command.
 - **Local recognition.** The Parakeet model runs on your Mac (Neural Engine), after a one-time model download of about 600 MB. Russian and 24 other European languages, detected automatically.
 - **Export.** TXT and SRT for free; DOCX, PDF, CSV, VTT, Markdown, HTML in Pro.
 - **For terminal and AI chats (Pro).** A `heardly` command line tool (paid Pro only) and an optional MCP connection that lets ChatGPT or Claude see a live call (off by default).
