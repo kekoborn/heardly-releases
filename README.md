@@ -6,7 +6,7 @@ Website: **[heardly.pro](https://heardly.pro/)** · Docs: [heardly.pro/docs](htt
 
 **[⬇ Download Heardly.dmg](https://github.com/kekoborn/heardly-releases/releases/latest/download/Heardly.dmg)** (always the latest version, notarized by Apple)
 
-> Not to be confused with similarly named products: heard.ly (book summaries), heardly.io (social lead search), Heardle (music game). The official site is [heardly.pro](https://heardly.pro/).
+> Not to be confused with similarly named products: heard.ly and the Heardly app in the App Store (book summaries), heardly.ie (AI call receptionist), heardly.io (social lead search), Heardle (music game). Heardly for Mac is only at [heardly.pro](https://heardly.pro/).
 
 ---
 
@@ -80,8 +80,8 @@ All versions are listed on the [Releases](https://github.com/kekoborn/heardly-re
 
 - Нужен Mac на Apple Silicon (M1 и новее) с macOS 14 или новее.
 - Русский и ещё 24 европейских языка, язык определяется сам.
-- 14 дней все функции Pro без карты, потом бесплатная версия: диктовка без лимита, по 40 минут в месяц на звонки и на файлы. Pro: 499 ₽ в месяц или 3 990 ₽ в год (в России); платёж за период разовый, автопродления нет.
+- 14 дней все функции Pro без карты, потом бесплатная версия: диктовка без лимита, по 40 минут в месяц на звонки и на файлы. Pro: 499 ₽ в месяц или 3 990 ₽ в год в России, $9.99 в месяц или $79.99 в год в остальных странах; платёж за период разовый, автопродления нет.
 - Перед записью звонка предупредите собеседников: Heardly им не виден, а согласие на запись может требоваться по закону или правилам компании.
 - Поддержка: support@kekoborn.ru.
 
-Не путать с heard.ly (книжные саммари), heardly.io (поиск клиентов в соцсетях) и Heardle (музыкальная игра). Официальный сайт — [heardly.pro](https://heardly.pro/).
+Не путать с heard.ly и приложением Heardly в App Store (книжные саммари), heardly.ie (ИИ-ресепшн), heardly.io (поиск клиентов в соцсетях) и Heardle (музыкальная игра). Heardly для Mac — только на сайте — [heardly.pro](https://heardly.pro/).
